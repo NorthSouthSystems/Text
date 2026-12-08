@@ -3,7 +3,7 @@
         <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
         <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
 
-        <DotNetVersion>11.0.0</DotNetVersion>
+        <DotNetVersion>11.0.1</DotNetVersion>
     </PropertyGroup>
 
     <ItemGroup>
