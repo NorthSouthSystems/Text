@@ -13,7 +13,7 @@
         <!-- https://github.com/JoshClose/CsvHelper/blob/master/docs/releases/v34.0.0/migration.md -->
         <PackageVersion Include="CsvHelper" Version="[33.1.0,34.0.0)" />
         <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
-        <PackageVersion Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1" />
+        <PackageVersion Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4" />
         <PackageVersion Include="morelinq" Version="4.4.0" />
         <PackageVersion Include="Nerdbank.GitVersioning" Version="3.10.94" />
         <PackageVersion Include="NuGet.Protocol" Version="8.0.0" />
